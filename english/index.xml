@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Home on Abhijit Mohanta</title>
+    <link>https://mohantaabhijit.github.io/english/</link>
+    <description>Recent content in Home on Abhijit Mohanta</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 10 Apr 2022 00:00:00 +0000</lastBuildDate><atom:link href="https://mohantaabhijit.github.io/english/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Certifications</title>
+      <link>https://mohantaabhijit.github.io/english/certifications/</link>
+      <pubDate>Sun, 10 Apr 2022 00:00:00 +0000</pubDate>
+      
+      <guid>https://mohantaabhijit.github.io/english/certifications/</guid>
+      
+        <description>Hugo Certifications</description>
+      
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://mohantaabhijit.github.io/english/archives/</link>
+      <pubDate>Tue, 28 May 2019 00:00:00 +0000</pubDate>
+      
+      <guid>https://mohantaabhijit.github.io/english/archives/</guid>
+      
+        <description></description>
+      
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://mohantaabhijit.github.io/english/awards/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://mohantaabhijit.github.io/english/awards/</guid>
+      
+        <description></description>
+      
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://mohantaabhijit.github.io/english/contact/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://mohantaabhijit.github.io/english/contact/</guid>
+      
+        <description>&lt;p&gt;I welcome communication regarding research activities,  collaborations, and other professional opportunities.  Please feel free to contact me through the following channels.&lt;/p&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://mohantaabhijit.github.io/english/interests-experience/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://mohantaabhijit.github.io/english/interests-experience/</guid>
+      
+        <description>&lt;div style=&#34;margin-bottom: 25px; font-size: 1.13em;&#34;&gt;
+My primary research interests and areas of expertise include the following:
+&lt;/div&gt;
+&lt;p style=&#34;margin: 0 0 2px 0;&#34;&gt;➤ Text-to-Speech Synthesis (TTS) for Low-Resource Languages&lt;/p&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://mohantaabhijit.github.io/english/key-contributions/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://mohantaabhijit.github.io/english/key-contributions/</guid>
+      
+        <description>&lt;div style=&#34;margin-bottom: 25px; font-size: 1.13em;&#34;&gt;
+This section provides an overview of our significant contributions and key research achievements.
+&lt;/div&gt;
+&lt;p style=&#34;margin: 0 0 4px 0;&#34;&gt;➤ Developed a Text-to-Speech (TTS) system for Mizo, a low-resource tonal language. &lt;a href=&#34;https://clst.iitg.ac.in/tts/en-to-mizo/&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34; style=&#34;text-decoration: none;&#34;&gt;Live Model&lt;/a&gt;.&lt;/p&gt;</description>
+      
+    </item>
+    
+  </channel>
+</rss>
